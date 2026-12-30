@@ -1,0 +1,136 @@
+@"
+# ============================================
+# حساس — بيانات ومفاتيح ونماذج
+# ============================================
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+credentials/
+*.secret
+
+# ============================================
+# بيانات — ممنوع ترفع
+# ============================================
+data/
+datasets/
+dataset/
+raw_data/
+processed_data/
+samples/
+patients/
+records/
+uploads/
+exports/
+reports/
+generated/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.json
+*.jsonl
+*.ndjson
+*.xml
+*.yaml
+*.yml
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.sql
+*.dump
+*.backup
+*.bak
+
+# استثناء package.json و tsconfig (ضروريين للمشروع)
+!package.json
+!package-lock.json
+!tsconfig.json
+!tsconfig.*.json
+!vite.config.*
+!tailwind.config.*
+!postcss.config.*
+!components.json
+!.eslintrc*
+!.prettierrc*
+!vercel.json
+!netlify.toml
+
+# ============================================
+# نماذج مدربة — ممنوع ترفع
+# ============================================
+models/
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.tflite
+*.pb
+*.bin
+*.safetensors
+*.model
+*.weights
+
+# ============================================
+# node_modules & Python
+# ============================================
+node_modules/
+dist/
+build/
+.vite/
+.next/
+out/
+coverage/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# ============================================
+# IDE & OS
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================
+# Logs & Temp
+# ============================================
+*.log
+logs/
+*.tmp
+*.temp
+temp/
+tmp/
+
+# ============================================
+# OneDrive
+# ============================================
+*.tmp
+~$*
+"@ | Out-File -FilePath .gitignore -Encoding utf8
