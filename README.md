@@ -168,6 +168,15 @@ POST /reports/generate
 GET  /health
 ```
 
+## Screenshots
+
+| | |
+|---|---|
+| **Dashboard** | **Lab Results** |
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Lab Results](docs/screenshots/lab-results.png) |
+| **Trends** | **AI Assistant** |
+| ![Trends](docs/screenshots/trends.png) | ![AI Assistant](docs/screenshots/ai-assistant.png) |
+
 ## Limitations
 
 - Demo data is synthetic; no clinical inference should be drawn from it.
